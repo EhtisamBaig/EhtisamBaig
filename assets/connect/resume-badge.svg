@@ -1,0 +1,16 @@
+<svg width="93" height="42" viewBox="0 0 93 42" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0047FF">
+        <animate attributeName="stop-color" values="#0047FF;#5a5a63;#0047FF" dur="3.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#5a5a63">
+        <animate attributeName="stop-color" values="#5a5a63;#0047FF;#5a5a63" dur="3.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="91" height="40" rx="21" fill="#f4f4f6" stroke="url(#g)" stroke-width="2">
+    <animate attributeName="stroke-width" values="1.5;2.4;1.5" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="46.5" y="26.0" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif" font-size="15" font-weight="700" fill="#0047FF">Resume</text>
+</svg>

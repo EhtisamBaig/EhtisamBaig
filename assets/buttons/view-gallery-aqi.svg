@@ -1,0 +1,23 @@
+<svg width="220" height="50" viewBox="0 0 220 50" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0047FF">
+        <animate attributeName="stop-color" values="#0047FF;#7A0C2E;#0047FF" dur="3.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7A0C2E">
+        <animate attributeName="stop-color" values="#7A0C2E;#0047FF;#7A0C2E" dur="3.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="216" height="46" rx="25" fill="#f4f4f6" stroke="url(#gbg)" stroke-width="2.4">
+    <animate attributeName="stroke-width" values="1.8;2.8;1.8" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="30" cy="25.0" r="4" fill="#0047FF">
+    <animate attributeName="r" values="3;5;3" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#0047FF;#7A0C2E;#0047FF" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="118.0" y="31.0" text-anchor="middle" font-family="Segoe UI, Verdana, sans-serif" font-size="16" font-weight="700" fill="#2a2a30">View Gallery</text>
+  <path d="M 188 20.0 L 196 25.0 L 188 30.0" stroke="#7A0C2E" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <animateTransform attributeName="transform" type="translate" values="0 0; 4 0; 0 0" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+</svg>

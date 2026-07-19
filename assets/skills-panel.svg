@@ -1,0 +1,232 @@
+<svg width="920" height="436" viewBox="0 0 920 436" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="chipBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#e2e8ff"/>
+    </linearGradient>
+    <linearGradient id="chipMaroon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7ecee"/>
+      <stop offset="100%" stop-color="#f0dfe2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="920" height="436" fill="#f4f4f6"/>
+  <text x="20" y="30" font-family="Segoe UI, Verdana, sans-serif" font-size="16" font-weight="700" fill="#2a2a30">Power Engineering</text><g transform="translate(20,44)">
+      <rect x="0" y="0" width="187.6" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="3.6s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Power System Analysis</text>
+    </g><g transform="translate(217.6,44)">
+      <rect x="0" y="0" width="202.79999999999998" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.9s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="3.9s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Power System Protection</text>
+    </g><g transform="translate(430.4,44)">
+      <rect x="0" y="0" width="233.2" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" begin="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="4.2s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Transmission &amp; Distribution</text>
+    </g><g transform="translate(673.5999999999999,44)">
+      <rect x="0" y="0" width="164.79999999999998" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="4.6s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Load Flow Analysis</text>
+    </g><text x="20" y="96" font-family="Segoe UI, Verdana, sans-serif" font-size="16" font-weight="700" fill="#2a2a30">Electrical</text><g transform="translate(20,110)">
+      <rect x="0" y="0" width="119.19999999999999" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.2s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Transformers</text>
+    </g><g transform="translate(149.2,110)">
+      <rect x="0" y="0" width="172.4" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Electrical Machines</text>
+    </g><g transform="translate(331.6,110)">
+      <rect x="0" y="0" width="104.0" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.9s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.9s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Switchgear</text>
+    </g><g transform="translate(445.6,110)">
+      <rect x="0" y="0" width="142.0" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="4.2s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Energy Metering</text>
+    </g><text x="20" y="162" font-family="Segoe UI, Verdana, sans-serif" font-size="16" font-weight="700" fill="#2a2a30">Power Electronics</text><g transform="translate(20,176)">
+      <rect x="0" y="0" width="240.79999999999998" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="4.6s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">IGBTs / MOSFETs / Thyristors</text>
+    </g><g transform="translate(270.79999999999995,176)">
+      <rect x="0" y="0" width="134.39999999999998" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" begin="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="3.2s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">PWM Techniques</text>
+    </g><g transform="translate(415.19999999999993,176)">
+      <rect x="0" y="0" width="271.2" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">AC-DC / DC-DC / DC-AC Converters</text>
+    </g><text x="20" y="228" font-family="Segoe UI, Verdana, sans-serif" font-size="16" font-weight="700" fill="#2a2a30">Embedded Systems</text><g transform="translate(20,242)">
+      <rect x="0" y="0" width="111.6" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.9s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.9s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Arduino IDE</text>
+    </g><g transform="translate(141.6,242)">
+      <rect x="0" y="0" width="66.0" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" begin="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="4.2s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">ESP32</text>
+    </g><g transform="translate(217.6,242)">
+      <rect x="0" y="0" width="180.0" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="4.6s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">8051 Microcontroller</text>
+    </g><g transform="translate(407.6,242)">
+      <rect x="0" y="0" width="149.6" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.2s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">UART | SPI | I2C</text>
+    </g><g transform="translate(567.2,242)">
+      <rect x="0" y="0" width="248.39999999999998" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Sensors &amp; Signal Conditioning</text>
+    </g><text x="20" y="294" font-family="Segoe UI, Verdana, sans-serif" font-size="16" font-weight="700" fill="#2a2a30">Programming</text><g transform="translate(20,308)">
+      <rect x="0" y="0" width="50.8" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.9s" begin="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="3.9s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">C++</text>
+    </g><g transform="translate(80.8,308)">
+      <rect x="0" y="0" width="240.79999999999998" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" begin="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="4.2s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Data Structures &amp; Algorithms</text>
+    </g><g transform="translate(331.59999999999997,308)">
+      <rect x="0" y="0" width="104.0" height="30" rx="15" fill="url(#chipBlue)" stroke="#0047FF" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#0047FF">
+        <animate attributeName="r" values="2;3.6;2" dur="4.6s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Embedded C</text>
+    </g><text x="20" y="360" font-family="Segoe UI, Verdana, sans-serif" font-size="16" font-weight="700" fill="#2a2a30">Software &amp; Simulation Tools</text><g transform="translate(20,374)">
+      <rect x="0" y="0" width="73.6" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" begin="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.2s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">MATLAB</text>
+    </g><g transform="translate(103.6,374)">
+      <rect x="0" y="0" width="88.8" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Simulink</text>
+    </g><g transform="translate(202.39999999999998,374)">
+      <rect x="0" y="0" width="58.4" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.9s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.9s" begin="0.3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">ETAP</text>
+    </g><g transform="translate(270.79999999999995,374)">
+      <rect x="0" y="0" width="81.19999999999999" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.2s" begin="0.6s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="4.2s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Proteus</text>
+    </g><g transform="translate(361.99999999999994,374)">
+      <rect x="0" y="0" width="88.8" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.6s" begin="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="4.6s" begin="0.9s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">Multisim</text>
+    </g><g transform="translate(460.79999999999995,374)">
+      <rect x="0" y="0" width="58.4" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.2s" begin="1.2s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.2s" begin="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">PSIM</text>
+    </g><g transform="translate(529.1999999999999,374)">
+      <rect x="0" y="0" width="81.19999999999999" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.6s" begin="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">AutoCAD</text>
+    </g><g transform="translate(620.3999999999999,374)">
+      <rect x="0" y="0" width="180.0" height="30" rx="15" fill="url(#chipMaroon)" stroke="#7A0C2E" stroke-width="1.4" opacity="0.9">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.9s" begin="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <circle cx="14" cy="15.0" r="3" fill="#7A0C2E">
+        <animate attributeName="r" values="2;3.6;2" dur="3.9s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="24" y="19.5" font-family="Segoe UI, Verdana, sans-serif" font-size="13" font-weight="600" fill="#2a2a30">PowerWorld Simulator</text>
+    </g>
+</svg>
